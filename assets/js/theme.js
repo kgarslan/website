@@ -20,6 +20,13 @@
 			label();
 		});
 		label();
-		document.body.appendChild(b);
+		var icons = document.querySelector('#header .icons');
+		if (icons) {
+			var li = document.createElement('li');
+			li.appendChild(b);
+			icons.appendChild(li);
+		} else {
+			document.body.appendChild(b);
+		}
 	});
 })();
