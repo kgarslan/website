@@ -1,13 +1,13 @@
-
 <!DOCTYPE HTML>
 <!--
 	Editorial by HTML5 UP
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Curriculum Vitae</title>
+		<title>Search | Kerem Görkem Arslan</title>
+		<meta name="description" content="Kerem Görkem Arslan, Ph.D. candidate in political science at the University of Strasbourg: new religious movements and contemporary Paganism in Turkey and Europe." />
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -24,78 +24,28 @@
 							<!-- Header -->
 								<header id="header">
 									<a href="index.html" class="logo"><strong>Kerem Görkem Arslan's</strong> Website</a>
-									<ul class="icons">
+									<ul class="icons"><li><a href="https://orcid.org/0000-0001-7346-4031" class="icon brands fa-orcid"><span class="label">ORCID</span></a></li>
 										<li><a href="https://x.com/Kerem_G_Arslan" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
 										<li><a href="https://www.linkedin.com/in/keremgorkemarslan/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
 									</ul>
 								</header>
 
 							<!-- Content -->
-								<section>
-									<header class="main">
-										<h1>Curriculum Vitae</h1>
-									</header>
-
-									
-</head>
-<body>
-
-<script src="https://mozilla.github.io/pdf.js/build/pdf.js"></script>
-<canvas id="pdf-canvas"></canvas>
-
-<script>
-  var url = 'images/CV_Website_09.02.2025.pdf';
-
-  pdfjsLib.getDocument(url).promise.then(function(pdf) {
-      pdf.getPage(1).then(function(page) {
-          var scale = 1.5;
-          var viewport = page.getViewport({scale: scale});
-
-          var canvas = document.getElementById('pdf-canvas');
-          var context = canvas.getContext('2d');
-          canvas.height = viewport.height;
-          canvas.width = viewport.width;
-
-          var renderContext = {
-              canvasContext: context,
-              viewport: viewport
-          };
-          page.render(renderContext);
-      });
-  });
-</script>
-
-
-		
-									</section>
-
-						</div>
-					</div>
-
-				<!-- Sidebar -->
+<section><header class="main"><h1>Search</h1></header><p id="status" aria-live="polite"></p><ul id="results" class="entries"></ul></section>
+</div></div>
+<!-- Sidebar -->
 					<div id="sidebar">
 						<div class="inner">
 
-							<!-- Search -->
-								<section id="search" class="alt">
-									<form method="post" action="#">
-										<input type="text" name="query" id="query" placeholder="Search" />
-									</form>
-								</section>
+							
 
-							<!-- Menu -->
+							<!-- Search -->
+<section id="search" class="alt"><form method="get" action="search.html" role="search"><input type="search" name="q" id="query" placeholder="Search" aria-label="Search the site" required /></form></section>
+<!-- Menu -->
 								<nav id="menu">
 									<header class="major">
 										<h2>Menu</h2>
-									</header>
-									<ul>
-										<li><a href="index.html">Homepage</a></li>
-										<li><a href="about.me.html">About Me</a></li>
-										<li><a href="publications.html">Publications</a></li>
-										<li><a href="conference_paper_presentations.html">Conference Paper Presentations</a></li>
-										<li><a href="calls_for_papers.html">Calls for Papers</a></li>
-
-									</ul>
+									</header><ul><li><a href="index.html">Home</a></li><li><a href="about.me.html">About</a></li><li><a href="research_projects.html">Research</a></li><li><a href="publications.html">Publications</a></li><li><a href="conference_paper_presentations.html">Talks</a></li><li><a href="teaching.html">Teaching</a></li><li><a href="upcoming_events.html">Upcoming Events</a></li><li><a href="cv.html">CV</a></li><li><a href="media_appearances.html">Media</a></li><li><a href="calls_for_papers.html">Calls for Papers</a></li></ul>
 								</nav>
 
 							<!-- Section -->
@@ -104,7 +54,7 @@
 							<section>
     <header class="major">
         <h2><i class="icon solid fa-envelope"></i> Get in Touch</h2>
-    </header>
+    </header><p><a href="mailto:kg.arslan@unistra.fr">kg.arslan@unistra.fr</a><br />ORCID: <a href="https://orcid.org/0000-0001-7346-4031">0000-0001-7346-4031</a><br />Strasbourg, France</p>
     <ul class="contact">
 										
 
@@ -132,7 +82,7 @@
 
 							<!-- Footer -->
 								<footer id="footer">
-									<p class="copyright">&copy; Untitled. All rights reserved. Demo Images: <a href="https://unsplash.com">Unsplash</a>. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+									<p class="copyright">&copy; 2026 Kerem Görkem Arslan. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
 								</footer>
 
 						</div>
@@ -147,5 +97,6 @@
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 
-	</body>
+	<script src="assets/js/search.js"></script>
+</body>
 </html>
