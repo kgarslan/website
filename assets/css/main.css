@@ -2273,3 +2273,5 @@ button,
     padding-top: 0; }
 
 .entries{list-style:none;padding:0}.entries li{display:flex;gap:1.25em;align-items:flex-start;padding:1em 0;border-bottom:1px solid rgba(210,215,217,.75)}.entries li>div{flex:1;order:1}.entries .thumb{order:2;flex:0 0 90px;border:0}.entries .thumb img{width:90px;max-height:120px;object-fit:contain}
+
+.posts .image img.poster { height: 24em; object-fit: contain; }
