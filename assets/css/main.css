@@ -2289,3 +2289,6 @@ html.dark input[type="text"], html.dark input[type="email"], html.dark input[typ
 html.dark hr, html.dark .entries li, html.dark #menu ul, html.dark #sidebar section, html.dark #sidebar .inner > * , html.dark .posts article:before, html.dark .posts article:after, html.dark .features article:before { border-color: #343a44; }
 html.dark .posts article:before, html.dark .posts article:after { background-color: #343a44; }
 html.dark .entries .thumb img, html.dark img[src*="PLACEHOLDER"] { background: #fff; }
+
+/* HAL (open archive) link in header icons: no Font Awesome glyph exists, so a text mark is used */
+ul.icons li .icon.icon-hal:before { content: "HAL"; font-family: "Roboto Slab", serif; font-weight: 700; font-size: 0.95em; letter-spacing: 0.02em; text-transform: none; }
