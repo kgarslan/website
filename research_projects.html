@@ -76,6 +76,29 @@
                 width: 100%;
             }
         }
+        .image-content.logos {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .image-content.logos img {
+            max-width: 220px;
+            border-radius: 0;
+        }
+
+        .image-content.logos .logo-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .image-content.logos .logo-row img {
+            max-width: 120px;
+        }
+
         p {
             margin-bottom: 16px;
         }
@@ -89,7 +112,13 @@
             <p>SoLaRe is a doctoral laboratory founded by and for doctoral researchers as a scientific animation structure of the interdisciplinary <a href="https://www.misha.fr/recherche/religis/" target="_blank" rel="noopener">ReligiS</a> programme (Religions and Societies Facing Contemporary Challenges – France 2030). It supports high-level research training across the eighty laboratories affiliated with ReligiS, focusing on renewing methodological approaches, fostering interdisciplinarity, and internationalising doctoral work on religious phenomena.</p>
             <p>The laboratory is organised around three thematic axes: the production, transmission, and circulation of the religious; lived religion (individual, intimate, collective, and social experiences); and the powers, institutionalisation, and administration of religious phenomena.</p>
         </div>
-        <!-- image alanı: görsel daha sonra eklenecek -->
+        <div class="image-content logos">
+            <img src="images/logo-solare.png" alt="Logo of the SoLaRe doctoral laboratory (Sociétés, Laïcités, Religions)" />
+            <div class="logo-row">
+                <a href="https://www.misha.fr/recherche/religis/" target="_blank" rel="noopener"><img src="images/logo-religis.png" alt="Logo of the ReligiS Programme, University of Strasbourg" /></a>
+                <img src="images/logo-france-2030.png" alt="France 2030 logo" />
+            </div>
+        </div>
     </div>
 
 <hr class="major" />
@@ -101,7 +130,9 @@
             <p>Created at the initiative of the Institut français Centre Saint-Louis and hosted by PISAI from the 2025 academic year, the Chair brings together universities and research institutions from both shores of the Mediterranean to support research, training, and public debate on the relationship between religions and societies in the Mediterranean world.</p>
             <p>As a doctoral member, Kerem Görkem Arslan takes part in the Chair's seminars and doctoral meetings, including sessions held in Rome, contributing a Turkey-focused perspective to the Chair's comparative, non-confessional approach to religion and society in the Mediterranean.</p>
         </div>
-        <!-- image alanı: görsel daha sonra eklenecek -->
+        <div class="image-content logos">
+            <a href="https://www.pisai.it/" target="_blank" rel="noopener"><img src="images/logo-chaire-mediterranee.png" alt="Logo of the Chaire Méditerranée, religions et sociétés" /></a>
+        </div>
     </div>
 
 <hr class="major" />
