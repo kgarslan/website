@@ -24,3 +24,6 @@ html.dark #upcoming-carousel .hc-viewport,html.dark #upcoming-carousel .hc-img i
  #upcoming-carousel .hc-img img{width:160px;height:220px}
 }
 @media (prefers-reduced-motion:reduce){#upcoming-carousel .hc-track{transition:none}}
+/* Keep the carousel from widening #main and pushing the sidebar off-screen */
+#main{min-width:0}
+#upcoming-carousel .hc-viewport{contain:inline-size;width:100%}
